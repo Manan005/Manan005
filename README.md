@@ -77,13 +77,13 @@ Software engineer with a founder's mindset, obsessed with building products from
 <summary><b>Smart Wardrobe Manager</b></summary>
 <br/>
 
-Cross-platform mobile application for wardrobe tracking and "Cost Per Wear" visualization.
+Cross-platform mobile application for wardrobe tracking, outfit scheduling and live local weather.
 
 | Attribute | Details |
 | :--- | :--- |
 | **Stack** | React Native, Expo, TypeScript, Supabase, Reanimated |
 | **Scale** | Responsive "Bento Grid" dashboard, 60fps interactions |
-| **Performance** | Context-aware "Smart Shuffle" via live Weather API data |
+| **Features** | "Smart Shuffle" outfit randomizer that keeps locked items |
 | **Security** | Secure sessions managed via Supabase Auth |
 
 </details>
